@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Android / Gradle (machine-local & build outputs)
+android/.gradle/
+android/.kotlin/
+android/local.properties
+android/.idea/
+android/*.iml
+android/build/
+android/*/build/
+android/captures/
+android/.externalNativeBuild/
+android/.cxx/
+*.apk
+*.aab
+
+# Secrets, signing keystores & environment files (NEVER commit)
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pepk
+signing.properties
+keystore.properties
+
+# Generated data caches, local databases & generated web bundle
+data/cache/
+data/offers.sqlite
+data/offers.sqlite-shm
+data/offers.sqlite-wal
+data/offers_snapshot.json
+data/mobile/
+web/index.html
+
+# Separate companion GitHub Pages repository checkout (blagoslov333-cloud/general-deals-data)
+gh-pages-repo/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
